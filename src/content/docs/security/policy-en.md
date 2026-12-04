@@ -51,6 +51,14 @@ Your report should ideally include:
 
 We respond promptly upon receiving your report and work with you to understand and analyze the vulnerability. We use established standards (e.g. CVSS) to assess severity. The priority for remediation is determined by impact, severity, and the complexity of exploitation. We keep you informed of progress throughout the process.
 
+## Security advisories and CVE identification numbers
+
+For confirmed vulnerabilities affecting our code, we commit to publishing a GitHub repository security advisory for the affected repository. The advisory will provide relevant information about the vulnerability, affected versions, fixed versions, and available mitigations, as far as this information can be disclosed responsibly.
+
+Where appropriate, we will also request a CVE identification number through GitHub. The decision will take into account factors such as the severity, external relevance, and distinct nature of the vulnerability.
+
+Security advisories will be published in accordance with the coordinated disclosure process and any necessary confidentiality period.
+
 ## What you can expect from us
 
 We commit to:

@@ -48,6 +48,14 @@ Ihre Meldung sollte idealerweise enthalten:
 
 Nach Eingang Ihrer Meldung reagieren wir umgehend und arbeiten mit Ihnen zusammen, um die Schwachstelle zu verstehen und zu analysieren. Zur Bewertung des Schweregrads orientieren wir uns an etablierten Standards (z. B. CVSS). Die Priorität für die Behebung ergibt sich aus Auswirkung, Schweregrad und Komplexität der Ausnutzbarkeit. Wir halten Sie über den Fortschritt der Bearbeitung auf dem Laufenden.
 
+## Security Advisories und CVE-Identifikationsnummern
+
+Für bestätigte Schwachstellen, die unseren Quellcode betreffen, verpflichten wir uns, für das betroffene Repository ein GitHub Security Advisory zu veröffentlichen. Das Advisory wird, soweit dies verantwortungsvoll möglich ist, relevante Informationen zur Schwachstelle, zu betroffenen und korrigierten Versionen sowie zu verfügbaren Abhilfemaßnahmen enthalten.
+
+Wenn dies sinnvoll ist, werden wir über GitHub außerdem eine CVE-Identifikationsnummer beantragen. Dabei berücksichtigen wir insbesondere den Schweregrad, die externe Relevanz und die eigenständige Abgrenzbarkeit der Schwachstelle.
+
+Security Advisories werden im Rahmen des koordinierten Offenlegungsprozesses und unter Berücksichtigung einer gegebenenfalls erforderlichen Vertraulichkeitsfrist veröffentlicht.
+
 ## Was Sie von uns erwarten können
 
 Wir verpflichten uns dazu,
