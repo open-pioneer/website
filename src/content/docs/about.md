@@ -1,6 +1,7 @@
 ---
 title: Open Pioneer Trails
 description: Open Pioneer Trails is an open-source framework for building tailored, high-performance GeoIT web applications.
+template: splash
 ---
 
 Open Pioneer Trails is an open development platform for creating tailored web-based GeoIT applications. Its lean, high-performance runtime and modern development tools help teams deliver powerful map-centric solutions efficiently — from focused specialist applications to larger, feature-rich web clients.
