@@ -22,8 +22,13 @@ This list is based on input from the community and curated by the Open Pioneer T
 
 ## Creating Issues
 
-Community members can create issues for the individual Open Pioneer Trails packages.  
-These may include suggestions for improvements or feature requests.
+Community members can view existing issues and create new ones on the GitHub pages of the individual repositories, for example:
+* [Trails Core Packages - Issues](https://github.com/open-pioneer/trails-core-packages/issues), 
+* [Trails OpenLayers Base Packages - Issues](https://github.com/open-pioneer/trails-openlayers-base-packages/issues), 
+* [Trails Starter - Issues](https://github.com/open-pioneer/trails-starter/issues), and 
+* [Trails Build Tools - Issues](https://github.com/open-pioneer/trails-build-tools/issues)
+
+Issues may include suggestions for improvements or feature requests, for example.
 
 ## Contributing
 
